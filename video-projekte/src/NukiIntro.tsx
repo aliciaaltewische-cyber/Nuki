@@ -27,11 +27,11 @@ export const NUKI_INTRO_DURATION = f(5.6);
 const WIN = { cx: 630, cy: 532, r: 190 };
 const FLOOR_Y = 1745; // Fußlinie der Figuren
 
-const A_SIZES: [number, number][] = [
-  [506, 1202],
-  [325, 1183],
-  [509, 1189],
-  [354, 1194],
+const A_SIZES: [number, number, number][] = [
+  [731, 1427, 0.43],
+  [307, 1059, 0.57],
+  [735, 1443, 0.452],
+  [370, 1058, 0.562],
 ];
 const N_SIZES: [number, number][] = [
   [463, 339],
@@ -47,7 +47,7 @@ const Alicia: React.FC<{ t: number }> = ({ t }) => {
   const walking = t < walkEnd;
   const pose = walking ? Math.floor(t * 7.5) % 4 : 1;
   const H = 860;
-  const [w, h] = A_SIZES[pose];
+  const [w, h, ax] = A_SIZES[pose];
   const width = (w / h) * H;
   const cx = interpolate(p, [0, 1], [-260, 360]);
   const bob = walking ? Math.abs(Math.sin(t * Math.PI * 3.75)) * -10 : 0;
@@ -55,7 +55,7 @@ const Alicia: React.FC<{ t: number }> = ({ t }) => {
   return (
     <Img
       src={staticFile(`intro/alicia-${pose + 1}.png`)}
-      style={{ position: "absolute", left: cx - width / 2, top: FLOOR_Y - H + bob, height: H, width, opacity: out }}
+      style={{ position: "absolute", left: cx - width * ax, top: FLOOR_Y - H + bob, height: H, width, opacity: out }}
     />
   );
 };
