@@ -17,3 +17,9 @@ KI Video Editor/Raw Footage/**/*.heic
 KI Video Editor/Exports/**/*.jpg
 KI Video Editor/References/*.jpg
 KI Video Editor/References/*.jpeg
+KI Video Editor/References/**/*.jpg
+KI Video Editor/References/**/*.jpeg
+KI Video Editor/References/**/*.png
+!KI Video Editor/References/brand-sheet-vorschau.png
+!KI Video Editor/References/handschrift-optionen.png
+!KI Video Editor/References/rosa-test.png
