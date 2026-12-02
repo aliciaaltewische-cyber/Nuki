@@ -51,10 +51,11 @@ const Alicia: React.FC<{ t: number }> = ({ t }) => {
   const width = (w / h) * H;
   const cx = interpolate(p, [0, 1], [-260, 360]);
   const bob = walking ? Math.abs(Math.sin(t * Math.PI * 3.75)) * -10 : 0;
+  const out = interpolate(t, [3.2, 3.6], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <Img
       src={staticFile(`intro/alicia-${pose + 1}.png`)}
-      style={{ position: "absolute", left: cx - width / 2, top: FLOOR_Y - H + bob, height: H, width }}
+      style={{ position: "absolute", left: cx - width / 2, top: FLOOR_Y - H + bob, height: H, width, opacity: out }}
     />
   );
 };
