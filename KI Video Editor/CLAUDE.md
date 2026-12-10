@@ -66,6 +66,7 @@ Hinweise:
 - Storyboards (Bilder) gehören nicht in „KI Video Editor“, sondern werden im Chat geschickt.
 
 ## Brand Sheet
+Randnotiz-Schrift ist **Ms Madi** (in Remotion weiterhin über die Konstante `GOCHI` in `brandFonts.ts`). Nur für kurze Texte, nie für Captions.
 Mein Brand Sheet liegt in `KI Video Editor/References/brand-sheet.md`.
 **Halte dich bei jedem Edit daran** (Schriften, Farben, Captions, Schnitt-Tempo, Zooms,
 Motion Graphics, Musik/Sound). Fehlt es noch, sag es mir, bevor du schneidest.
